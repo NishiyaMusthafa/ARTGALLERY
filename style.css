@@ -1,0 +1,448 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Poppins:wght@300;400;500;600&display=swap');
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:
+    radial-gradient(circle at top left,rgba(200,162,74,.15),transparent 30%),
+    radial-gradient(circle at bottom right,rgba(255,255,255,.05),transparent 35%),
+    linear-gradient(135deg,#1A120B,#24170F,#2C1C14,#140D09);
+
+    color:#F8F4EE;
+
+    min-height:100vh;
+
+}
+
+.navbar{
+
+    background:rgba(24,15,10,.88);
+
+    backdrop-filter:blur(18px);
+
+    border-bottom:1px solid rgba(200,162,74,.2);
+
+    padding:15px 0;
+
+}
+
+.navbar-brand{
+
+    font-family:'Playfair Display',serif;
+
+    font-size:34px;
+
+    color:#D6B35A !important;
+
+    letter-spacing:1px;
+
+}
+
+
+
+/* Hero Section */
+
+.hero{
+
+    text-align:center;
+
+    padding:80px 20px;
+
+}
+
+
+.heading{
+
+    font-family:'Playfair Display',serif;
+
+    font-size:72px;
+
+    color:#D6B35A;
+
+    font-weight:700;
+
+    line-height:1.2;
+
+}
+
+
+.subheading{
+
+    font-size:20px;
+
+    color:#DDD4C8;
+
+    line-height:1.8;
+
+    max-width:700px;
+
+    margin:20px auto;
+
+}
+
+
+
+/* Search bar */
+
+input{
+
+    border-radius:30px !important;
+
+    padding:15px !important;
+
+    border:none !important;
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+
+}
+
+
+
+/* Art Cards */
+
+
+.art-card{
+
+    background:rgba(255,255,255,.05);
+
+    border:1px solid rgba(214,179,90,.22);
+
+    border-radius:22px;
+
+    overflow:hidden;
+
+    backdrop-filter:blur(12px);
+
+    transition:.45s;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.35);
+
+}
+
+.art-card:hover{
+
+    transform:translateY(-12px);
+
+    border-color:#D6B35A;
+
+    box-shadow:0 20px 45px rgba(214,179,90,.18);
+
+}
+
+
+.card-body{
+
+    text-align:center;
+
+    padding:25px;
+
+}
+
+
+
+.card-img-top{
+
+    height:350px;
+    width: 100%;
+
+    object-fit:cover;
+
+}
+
+
+
+.card-title{
+
+    font-family:'Playfair Display',serif;
+
+    color:#FFD369;
+
+    font-size:25px;
+
+}
+
+
+
+.card-body p{
+
+    color:#d6d6d6;
+
+}
+
+
+
+/* Gold Button */
+
+.btn-gold{
+
+    background:linear-gradient(90deg,#B88A2A,#D6B35A,#E9C971);
+
+    color:#111;
+
+    border:none;
+
+    border-radius:35px;
+
+    padding:13px 34px;
+
+    font-weight:600;
+
+    transition:.4s;
+
+    box-shadow:0 12px 25px rgba(214,179,90,.25);
+
+}
+
+.btn-gold:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 18px 35px rgba(214,179,90,.4);
+
+}
+
+
+
+/* Details Page */
+
+
+.detail-page{
+
+    padding:70px 0;
+
+}
+
+
+
+.detail-image{
+
+    width:100%;
+
+    max-height:550px;
+
+    object-fit:contain;
+
+    border-radius:20px;
+    background:#181818;
+
+    padding:12px;
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    box-shadow:0 15px 35px rgba(0,0,0,0.2);
+
+}
+
+
+
+.detail-page h3{
+
+    
+    color:#FFD369;
+    font-family:'Playfair Display',serif;
+
+    margin-bottom:20px;
+
+}
+
+
+.detail-page p{
+
+    color:#d4d4d4;
+
+
+    line-height:1.8;
+
+    font-size:17px;
+
+}
+
+
+.detail-page h5{
+
+     color:#FFD369;
+    font-weight:bold;
+
+}
+
+
+
+/* Footer */
+
+
+footer{
+
+    text-align:center;
+
+    padding:45px;
+
+    background:#120C08;
+
+    margin-top:80px;
+
+    color:#CFC5B8;
+
+    border-top:1px solid rgba(214,179,90,.15);
+
+}
+
+
+/* Mobile view */
+
+@media(max-width:768px){
+
+.heading{
+
+    font-size:35px;
+
+}
+
+
+.card-img-top{
+
+    height:230px;
+
+}
+
+}
+.art-card{
+
+    animation:fadeIn 1s ease;
+
+}
+.card-img-top{
+
+    transition:.4s;
+
+}
+
+.art-card:hover .card-img-top{
+
+    transform:scale(1.06);
+
+}
+
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+.collection{
+
+    padding:70px 0;
+
+}
+.login-page{
+
+    padding:90px 0;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    min-height:85vh;
+
+}
+/* ===== Login Page Upgrade ===== */
+.login-box{
+    background:#ffffff;
+    color:#222;
+    max-width:550px;
+    margin:auto;
+    padding:55px;
+    border-radius:28px;
+    box-shadow:0 25px 60px rgba(0,0,0,.35);
+}
+
+.login-box h1{
+    color:#6b4226;
+    font-family:'Cinzel',serif;
+    text-align:center;
+    margin-bottom:18px;
+}
+
+.login-small{
+    color:#b8860b;
+    text-align:center;
+    font-weight:600;
+    letter-spacing:2px;
+}
+
+.login-text{
+    color:#666;
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.login-box label{
+    color:#333;
+    font-weight:600;
+}
+
+.login-box .form-control{
+    background:#faf7f2;
+    border:1px solid #d8c3a5;
+    color:#333;
+}
+
+.login-box .form-control::placeholder{
+    color:#888;
+}
+
+.signup-link{
+    text-align:center;
+    margin-top:20px;
+    color:#555;
+}
+
+.signup-link a{
+    color:#b8860b;
+    font-weight:bold;
+    text-decoration:none;
+}
+
+.signup-link a:hover{
+
+color:#D6B35A;
+
+}
+.login-heading{
+
+    font-family:'Cinzel',serif;
+
+    font-size:42px;
+
+    color:#5A3921;
+
+    text-align:center;
+
+    margin-bottom:10px;
+
+}
